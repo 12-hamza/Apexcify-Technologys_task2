@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Listing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Product Listing</h1>
+
+  <!-- Filter -->
+  <select id="filter" onchange="filterProducts()">
+    <option value="all">All Products</option>
+    <option value="electronics">Electronics</option>
+    <option value="fashion">Fashion</option>
+  </select>
+
+  <!-- Product Card -->
+  <div class="card" id="card">
+    <h2 id="title"></h2>
+    <p id="owner"></p>
+    <p class="price" id="price"></p>
+  </div>
+
+  <!-- Controls -->
+  <div class="buttons">
+    <button onclick="prevProduct()">Previous</button>
+    <button onclick="nextProduct()">Next</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

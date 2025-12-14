@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+   background-color: rgb(167, 241, 217);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+select {
+  padding: 6px;
+  margin-bottom: 15px;
+}
+
+.card {
+  background: rgb(190, 47, 83);
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  animation: fade 0.5s ease;
+}
+
+.price {
+  color: #25f10a;
+  font-weight: bold;
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background: #f3670a;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3730a3;
+}
+
+/* Animation */
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
